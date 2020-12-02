@@ -10,9 +10,16 @@ cd ~/dev
 ````
 3. Lancer la commande du CLI
 ```
-vue create formation-vuejs
+vue create vue-formation
 ```
-4. Le CLI va vous poser une liste de questions.
+4. Le CLI va vous demander de répondre à une question. Sélectionnez l'option : Default (Vue 3 preview)
 
-Sélectionnez l'option : Default (Vue 3 preview)
-![preset](images/cli-pick-1.png)
+![preset](images/cli-choice-preset.png)
+
+5. Le projet est maintenant initialisé. Vous pouvez accéder à son répertoire root avec la commande suivante :
+````
+cd vue-formation
+````
+
+6. Ouvrir le projet dans votre éditeur de code (VSCode)
+![preset](images/vscode.png)
