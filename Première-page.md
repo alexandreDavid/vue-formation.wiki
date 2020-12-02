@@ -13,4 +13,6 @@ cd ~/dev
 vue create formation-vuejs
 ```
 4. Le CLI va vous poser une liste de questions.
+
 Sélectionnez l'option : Default (Vue 3 preview)
+![preset](images/cli-pick-1.png)
