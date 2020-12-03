@@ -8,7 +8,7 @@ Petite précision, une librairie Bootstrap développée en Vue.js existe (https:
 ** Bootstrap-vue n'est pas encore compatible avec la nouvelle version de Vue.js. **
 
 Dans le fichier index.html présent dans le répertoire, ajoutez la ligne suivante dans la partie head (https://getbootstrap.com/docs/4.5/getting-started/download/)
-```
+```html
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css" integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
 ```
 Nous avons maintenant accès au style CSS de bootstrap.
@@ -16,7 +16,7 @@ Nous avons maintenant accès au style CSS de bootstrap.
 2. Mise en page
 Nous allons ajouter une navbar sur la page actuelle. Pour cela, nous allons suivre la documentation de Bootstrap (https://getbootstrap.com/docs/4.5/components/navbar/).
 Dans le fichier src/App.vue, nous allons ajouter les lignes suivantes au début de l'élément template :
-```
+```html
 <nav class="navbar navbar-dark bg-dark">
   <a class="navbar-brand" href="/">
     <img class="logo" alt="Vue logo" src="./assets/logo.png">
@@ -45,7 +45,7 @@ npm install -D sass-loader sass
 ```
 
 On a maintenant la possibilité de saisir le style en Sass. On va donc changer la partie style de src/App.vue :
-```
+```css
 <style lang="scss">
 #app {
   text-align: center;
@@ -63,7 +63,7 @@ Afin de cabler le champ de recherche, une liste d'action doit être fait.
 D'abord, nous allons faire comprendre au script que nous voulons un champ dynamique.
 
 Dans la partie script, nous allons ajouter une nouvelle propriété à l'objet d'export par défaut.
-```
+```js
 data () {
   return {
     valueToSearchInput: ''
@@ -77,6 +77,26 @@ v-model="valueToSearchInput"
 ```
 Le champ est maintenant dynamique. Si on affiche le résultat dans le template, il se mettra à jour en même temps que l'utilisateur saisit du contenu.
 Nous allons ajouter la balise suivante dans le template sous la navbar précédemment insérée :
-```
+```html
 <div>Ma recherche est : {{ valueToSearchInput }}</div>
 ```
+
+5. Utiliser un évenement pour gérer la recherche
+Dans notre cas, il parait assez compliquer de faire une recherche sur chaque changement de la valeur de l'input.
+Dans ce cas, on peut utiliser un évenement que l'on va écouter.
+
+Sur le form que nous avons mis en place, nous allons récupérer l'action de submit.
+Il faut ajouter la propriété suivante sur le form :
+```html
+@submit.prevent="search(valueToSearchInput)"
+```
+Dès que l'utilisateur submit, Vue.js va appeler une méthode 'search'.
+Pour définir cette méthode search, dans la partie script, nous allons ajouter le code suivant sous data :
+```js
+methods: {
+  search (search) {
+    this.searchedValue = search
+  }
+}
+```
+On va aussi ajouter une nouvelle valeur dynamique searchedValue qu'on pourra ajouter au template.
