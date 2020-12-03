@@ -23,3 +23,15 @@ cd vue-formation
 
 6. Ouvrir le projet dans votre éditeur de code (VSCode)
 ![preset](images/vscode.png)
+
+7. Depuis le terminal, vous pouvez dorénavant lancer la commande de démarrage du projet sur vos machines :
+```
+npm run serve
+# OU
+yarn run serve
+```
+
+8. Le terminal devrait vous donner une URL locale sur laquelle le projet est disponible (http://localhost:8080)
+![preset](images/cli-app.png)
+
+Félicitations vous venez de créer votre première application Vue.js
