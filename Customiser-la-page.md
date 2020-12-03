@@ -78,7 +78,9 @@ v-model="valueToSearchInput"
 Le champ est maintenant dynamique. Si on affiche le résultat dans le template, il se mettra à jour en même temps que l'utilisateur saisit du contenu.
 Nous allons ajouter la balise suivante dans le template sous la navbar précédemment insérée :
 ```html
-<div>Ma recherche est : {{ valueToSearchInput }}</div>
+<div class="container mt-3">
+  <div>Ma recherche est : {{ valueToSearchInput }}</div>
+</div>
 ```
 
 5. Utiliser un évenement pour gérer la recherche
@@ -100,3 +102,17 @@ methods: {
 }
 ```
 On va aussi ajouter une nouvelle valeur dynamique searchedValue qu'on pourra ajouter au template.
+
+6. Afficher un message lorsqu'aucune valeur n'a été renseignée
+On va ajouter un message d'aide lorsque l'utilisateur n'a pas renseigné de valeur. On va utiliser une directive v-if couplé à v-else dans ce cas là (https://v3.vuejs.org/guide/conditional.html#v-if).
+On va ajouter la directive v-if dans la div affichant les résultats de recherche :
+```html
+v-if="searchedValue"
+```
+
+Et le code suivant doit être ajouté après cette même balise :
+```html
+<div class="alert alert-info" role="alert" v-else>
+  Saisissez le nom d'un titre pour rechecher un film.
+</div>
+```
