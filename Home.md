@@ -4,3 +4,4 @@
 
 * [Installation de l'environnement de travail](Installation-de-l'environnement-de-travail)
 * [Première page](Première-page)
+* [Customiser la page](Customiser-la-page)
