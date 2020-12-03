@@ -76,3 +76,4 @@ changeSearch (newValue) {
   this.valueToSearchInput = newValue
 }
 ```
+![compsants](images/utiliser-composants.png)

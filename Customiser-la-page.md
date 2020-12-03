@@ -113,6 +113,7 @@ v-if="searchedValue"
 Et le code suivant doit être ajouté après cette même balise :
 ```html
 <div class="alert alert-info" role="alert" v-else>
-  Saisissez le nom d'un titre pour rechecher un film.
+  Saisissez le nom d'un titre pour rechercher un film.
 </div>
 ```
+![customiser](images/customiser-page.png)
