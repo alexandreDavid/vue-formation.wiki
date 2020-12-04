@@ -53,10 +53,10 @@ Pour intégrer correctement le router dans l'architecture de l'application, on v
     <div class="collapse navbar-collapse justify-content-between">
       <ul class="navbar-nav">
         <li class="nav-item">
-          <router-link class="nav-link" to="/">Home</router-link>
+          <router-link class="nav-link" to="/">Accueil</router-link>
         </li>
         <li class="nav-item">
-          <router-link class="nav-link" to="/about">About</router-link>
+          <router-link class="nav-link" to="/about">A propos</router-link>
         </li>
       </ul>
       <form class="form-inline" @submit.prevent="search(valueToSearchInput)">
