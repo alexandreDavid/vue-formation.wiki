@@ -6,3 +6,4 @@
 * [Première page](Première-page)
 * [Customiser la page](Customiser-la-page)
 * [Utiliser les composants](Utiliser-les-composants)
+* [Routage](Routage)
