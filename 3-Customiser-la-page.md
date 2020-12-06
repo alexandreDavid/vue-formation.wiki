@@ -1,7 +1,7 @@
 # Customiser la page
 Le but de cette partie est de vous faire découvrir, par le biais d'un exmple simple, les différents moyens que propose Vue.js afin de permettre de customiser une page et de la rendre dynamique.
 
-1. Importer une librairie de composants
+## Importer une librairie de composants
 Pour avoir un rendu final intéressant et ne pas avoir à passer du temps sur la partie CSS, nous allons importer Bootstrap dans le projet.
 
 Petite précision, une librairie Bootstrap développée en Vue.js existe (https://bootstrap-vue.org/). Cependant, nous n'allons pas l'utiliser. Nous allons récupérer que le CSS de base via le CDN que nous allons utiliser via les classes standards de la librairie.
@@ -13,7 +13,7 @@ Dans le fichier index.html présent dans le répertoire, ajoutez la ligne suivan
 ```
 Nous avons maintenant accès au style CSS de bootstrap.
 
-2. Mise en page
+## Mise en page
 Nous allons ajouter une navbar sur la page actuelle. Pour cela, nous allons suivre la documentation de Bootstrap (https://getbootstrap.com/docs/4.5/components/navbar/).
 Dans le fichier src/App.vue, nous allons ajouter les lignes suivantes au début de l'élément template :
 ```html
@@ -35,7 +35,7 @@ Dans le fichier src/App.vue, nous allons ajouter les lignes suivantes au début 
 ```
 Si on rafraichit notre page dans le navigateur, on s'aperçoit que le rendu n'est pas vraiment parfait
 
-3. Installation de Sass pour la customisation du style
+## Installation de Sass pour la customisation du style
 Vue.js propose différents langages de programmation. En ce qui concerne le style, il peut utiliser le CSS classique, SASS, LESS ou bien STYLUS (https://cli.vuejs.org/guide/css.html).
 Nous allons donc utiliser SASS pour gérer notre rendu de manière efficace.
 
@@ -58,7 +58,7 @@ On a maintenant la possibilité de saisir le style en Sass. On va donc changer l
 </style>
 ```
 
-4. Rendre le champ de recherche dynamique
+## Rendre le champ de recherche dynamique
 Afin de cabler le champ de recherche, une liste d'action doit être fait.
 D'abord, nous allons faire comprendre au script que nous voulons un champ dynamique.
 
@@ -83,7 +83,7 @@ Nous allons ajouter la balise suivante dans le template sous la navbar précéde
 </div>
 ```
 
-5. Utiliser un évenement pour gérer la recherche
+## Utiliser un évenement pour gérer la recherche
 Dans notre cas, il parait assez compliquer de faire une recherche sur chaque changement de la valeur de l'input.
 Dans ce cas, on peut utiliser un évenement que l'on va écouter.
 
@@ -103,7 +103,7 @@ methods: {
 ```
 On va aussi ajouter une nouvelle valeur dynamique searchedValue qu'on pourra ajouter au template.
 
-6. Afficher un message lorsqu'aucune valeur n'a été renseignée
+## Afficher un message lorsqu'aucune valeur n'a été renseignée
 On va ajouter un message d'aide lorsque l'utilisateur n'a pas renseigné de valeur. On va utiliser une directive v-if couplé à v-else dans ce cas là (https://v3.vuejs.org/guide/conditional.html#v-if).
 On va ajouter la directive v-if dans la div affichant les résultats de recherche :
 ```html
@@ -117,3 +117,5 @@ Et le code suivant doit être ajouté après cette même balise :
 </div>
 ```
 ![customiser](images/customiser-page.png)
+
+## Rendre le bouton inutilisable lorsqu'il y a moins de 3 lettres de tapé

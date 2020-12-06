@@ -1,7 +1,7 @@
 # Utiliser les composants
 Maintenant que le système d'affichage dynamique a été abordé, nous allons passer à la gestion de composants.
 
-1. Créer son premier composant et l'appeler dans le parent
+## Créer son premier composant et l'appeler dans le parent
 On va d'abord supprimer le HelloWorld et créer un nouveau composant au même endroit : SearchHistoricValue.vue
 L'extension du fichier doit être .vue
 ```html
@@ -19,10 +19,10 @@ export default {
 </script>
 ```
 
-2. Appeler le composant
+## Appeler le composant
 Dans src/App.vue, nous allons remplacer HelloWorld par SearchHistoricValue dans template et dans script.
 
-3. Passer les propriétés au composant
+## Passer les propriétés au composant
 Dans le template, on va définir une propriété value qui sera égale à searchedValue.
 Si on recharge la page actuellement, le composant va afficher la valeur "searchedValue" en texte.
 Pour que la valeur soit bien celle rechercher, ou faut utiliser le binding :
@@ -33,7 +33,7 @@ v-bind:value="searchedValue"
 ```
 Le composant affiche maintenant la bonne valeur modifiée dynamiquement
 
-4. Utiliser le composant dans une liste
+## Utiliser le composant dans une liste
 Le but maintenant est de lister les dernières recherches en tant que liste. Premièrement on va sauvegarder dans le modèle les dernières recherches.
 Nous allons créer une nouvelle valeur dynamique étant un tableau vide par défaut. Nous allons l'appeler searchHistoryValues.
 
@@ -46,7 +46,7 @@ On va remplacer le nouveau composant par le code suivant :
 </div>
 ```
 
-5. Ajouter un évenement custom
+## Ajouter un évenement custom
 Dans le composant SearchHistoricValue, nous allons modifier le contenu par un bouton :
 ```html
 <button type="button" class="list-group-item list-group-item-action">
@@ -77,3 +77,5 @@ changeSearch (newValue) {
 }
 ```
 ![compsants](images/utiliser-composants.png)
+
+## Déplacer la navbar dans un nouveau composant nommé Navbar

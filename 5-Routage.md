@@ -2,7 +2,7 @@
 Dans cette partie, nous allons implémenter le système de routage de Vue.js (https://next.router.vuejs.org/).
 Il n'est pas ajouté par défaut.
 
-1. Ajouter Vue-router en tant que dépendance
+## Ajouter Vue-router en tant que dépendance
 **Petite précision, les fichiers risquent d'être écrasés (surtout App.vue).**
 Avant toute chose, on va renommer le fichier App.vue par App2.vue (Juste pour ne pas perdre le travail déjà réalisé)
 ```
@@ -18,7 +18,7 @@ Remettre la liste des recherches précédentes.
 Bien penser à aussi ajouter la partie script.
 Et enfin, remettre en place le SASS dans la partie style.
 
-2. Sauvegarder l'historique de recherche dans un nouveau fichier
+## Sauvegarder l'historique de recherche dans un nouveau fichier
 L'intérêt de cette étape est de permettre de gérer et d'accéder à l'historique depuis plusieurs endroits.
 On va créer un répertoire store dans lequel on va créer un fichier search-history.js 
 Le fichier doit contenir le code suivant :
@@ -38,11 +38,11 @@ export default {
 ```
 Dans App.vue, on va importer ce fichier et remplacer la gestion de searchHistoryValues par notre nouveau fichier.
 
-3. Déplacer La visualisation de l'historique dans view/home.vue
+## Déplacer La visualisation de l'historique dans view/home.vue
 On ne veut afficher l'historique que sur la page home. On va donc déplacer le code dans le fichier qui gère l'affichage de cette page.
 
-4. Retravailler l'aspect de la navbar
-Pour intégrer correctement le router dans l'architecture de l'application, on va remplacer le code du template de App.vue par celui là :
+## Retravailler l'aspect de la navbar
+Pour intégrer correctement le router dans l'architecture de l'application, on va remplacer le code du template de App.vue / ou Navbar.vue par celui là :
 ```html
 <template>
   <nav class="navbar navbar-dark bg-dark navbar-expand">

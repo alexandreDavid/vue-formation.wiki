@@ -35,3 +35,10 @@ yarn run serve
 ![cli](images/cli-app.png)
 
 Félicitations vous venez de créer votre première application Vue.js
+
+9. Afficher le projet dans l'interface de Vue-cli
+Pour lancer l'interface de Vue-cli, jouez la commande suivante
+```
+vue ui
+```
+Ensuite ajouter le projet dans l'interface
