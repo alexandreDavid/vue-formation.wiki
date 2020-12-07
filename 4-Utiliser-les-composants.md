@@ -79,3 +79,11 @@ changeSearch (newValue) {
 ![compsants](images/utiliser-composants.png)
 
 ## Déplacer la navbar dans un nouveau composant nommé Navbar
+
+## Ajouter un footer à l'application
+Créer un composant nommé Footer qui va contenir les informations suivantes :
+* Formation Vue.js
+* Du 7 au 9 Décembre 2020
+* Ajouter un lien sur https://v3.vuejs.org/
+Ces informations devront être affichées en ligne séparées par des |
+Mettre la couleur dark en tant que background-color et blanc pour le texte.

@@ -10,4 +10,5 @@
 ## Les essentiels de Vue.js
 
 * [Routage](5-Routage)
-* [Connexion API](6-Connexion-api)
+* [Modeles](6-Modeles)
+* [Connexion API](7-Connexion-api)
