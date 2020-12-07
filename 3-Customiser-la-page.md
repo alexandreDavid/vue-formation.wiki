@@ -43,6 +43,10 @@ Dans le terminal, lancez la commande suivante :
 ```
 npm install -D sass-loader sass
 ```
+Il faut redémarrer le serveur s'il est toujours en marche
+```
+npm run serve
+```
 
 On a maintenant la possibilité de saisir le style en Sass. On va donc changer la partie style de src/App.vue :
 ```css
@@ -118,4 +122,4 @@ Et le code suivant doit être ajouté après cette même balise :
 ```
 ![customiser](images/customiser-page.png)
 
-## Rendre le bouton inutilisable lorsqu'il y a moins de 3 lettres de tapé
+## Rendre le bouton inutilisable lorsqu'il y a moins de 3 lettres dans la recherche
