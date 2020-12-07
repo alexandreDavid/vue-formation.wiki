@@ -21,35 +21,32 @@ Et enfin, remettre en place le SASS dans la partie style.
 ## Retravailler l'aspect de la navbar
 Pour intégrer correctement le router dans l'architecture de l'application, on va remplacer le code du template de App.vue / ou Navbar.vue par celui là :
 ```html
-<template>
-  <nav class="navbar navbar-dark bg-dark navbar-expand">
-    <a class="navbar-brand" href="/">
-      <img class="logo" alt="Vue logo" src="./assets/logo.png">
-      SeekMovie
-    </a>
-    <div class="collapse navbar-collapse justify-content-between">
-      <ul class="navbar-nav">
-        <li class="nav-item">
-          <router-link class="nav-link" to="/">Accueil</router-link>
-        </li>
-        <li class="nav-item">
-          <router-link class="nav-link" to="/about">A propos</router-link>
-        </li>
-      </ul>
-      <form class="form-inline" @submit.prevent="search(valueToSearchInput)">
-        <input class="form-control mr-sm-2"
-          v-model="valueToSearchInput"
-          type="search"
-          placeholder="Saisissez un titre"
-          aria-label="Saisissez un titre">
-        <button class="btn btn-success my-2 my-sm-0" type="submit">
-          Rechercher
-        </button>
-      </form>
-    </div>
-  </nav>
-  <router-view/>
-</template>
+<nav class="navbar navbar-dark bg-dark navbar-expand">
+  <a class="navbar-brand" href="/">
+    <img class="logo" alt="Vue logo" src="./assets/logo.png">
+    SeekMovie
+  </a>
+  <div class="collapse navbar-collapse justify-content-between">
+    <ul class="navbar-nav">
+      <li class="nav-item">
+        <router-link class="nav-link" to="/">Accueil</router-link>
+      </li>
+      <li class="nav-item">
+        <router-link class="nav-link" to="/about">A propos</router-link>
+      </li>
+    </ul>
+    <form class="form-inline" @submit.prevent="search(valueToSearchInput)">
+      <input class="form-control mr-sm-2"
+        v-model="valueToSearchInput"
+        type="search"
+        placeholder="Saisissez un titre"
+        aria-label="Saisissez un titre">
+      <button class="btn btn-success my-2 my-sm-0" type="submit">
+        Rechercher
+      </button>
+    </form>
+  </div>
+</nav>
 ```
 
 ![routage](images/routage.png)
