@@ -12,3 +12,5 @@
 * [Routage](5-Routage)
 * [Modeles](6-Modeles)
 * [Connexion API](7-Connexion-api)
+* [Routage avancé](8-Routage-avance)
+* [Ouvrir une modal](9-Ouvrir-modal)

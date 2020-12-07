@@ -45,3 +45,21 @@ Dans MovieCard.vue, ajouter la gestion de la modal. Ouvrir celle-ci lorsque l'ut
 
 ## Insérer du contenu
 Dans cette modal, on va ajouter l'affiche et le nom du film.
+
+## Ajouter une transition sur la modal
+```scss
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.5s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+```
+```html
+<transition name="fade">
+  <div class="modal"></div>
+</transition>
+```
