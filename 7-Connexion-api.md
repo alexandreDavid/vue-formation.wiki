@@ -111,3 +111,6 @@ watch: {
 ## Afficher les premiers résultats des précédentes recherches dans le composant SearchHistoricValue
 Refaire l'appel REST à partir du composant et afficher les résultats sous forme de liste horizontale.
 Ne prendre que les 4 premiers.
+
+## En cas d'aucun résultat trouvé, afficher un message différent de Résultats (0)
+Utiliser un propriété computed pour afficher la valeur
