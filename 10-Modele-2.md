@@ -1,10 +1,12 @@
 # Modele 2
 On va reprendre la notion de modèle pour ajouter une page Ma liste dans l'application.
 
-## Ajouter une fichier nommé favourites.js
-Ce fichier devra gérer la liste des favoris de l'utilisateur
+## Gérer la liste des favoris de l'utilisateur
+Ajouter une fichier nommé favourites.js. Ce fichier doit contenir la liste des films que l'utilisateur à ajouter dans ses favories.
+Pensez au fait que l'utilisateur peut supprimer un film de sa liste de favoris
 
-## Ajouter un bouton Ajouter à ma liste dans la modal d'ouverture du détail d'un film
+## Ajouter un film 
+Ajouter un bouton Ajouter à ma liste dans la modal d'ouverture du détail d'un film
 Une fois cliqué, le film en question sera ajouté (ou supprimé) à la liste des favoris
 
 ## Créer une page Ma liste
