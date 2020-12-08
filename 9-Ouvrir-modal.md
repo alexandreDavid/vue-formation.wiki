@@ -5,16 +5,45 @@ On va utiliser le Teleport de Vue3 pour créer une modal qui va ouvrir les infor
 On va créer un composant Modal.vue, ajouter la gestion de la modal.
 ```html
 <teleport to="body">
-  <div v-if="modalOpen" class="modal">
-    <div>
-      I'm a teleported modal! 
-      (My parent is "body")
-      <button @click="modalOpen = false">
-        Close
-      </button>
+  <div class="modal">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">
+            <slot name="header">Titre</slot>
+          </h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close" @click="$emit('close')">
+            <span aria-hidden="true">×</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <slot></slot>
+        </div>
+        <div class="modal-footer">
+          <slot name="footer">
+            <button type="button" class="btn btn-secondary" data-dismiss="modal" @click="$emit('close')">Fermer</button>
+          </slot>
+        </div>
+      </div>
     </div>
   </div>
 </teleport>
+```
+
+```js
+<script>
+export default {
+  inheritAttrs: false,
+  data() {
+    return {
+      show: false
+    }
+  },
+  mounted() {
+    this.show = true
+  }
+}
+</script>
 ```
 
 ```scss
@@ -27,15 +56,9 @@ On va créer un composant Modal.vue, ajouter la gestion de la modal.
   align-items: center;
   justify-content: center;
 
-  div {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    background-color: white;
-    width: 300px;
-    height: 300px;
-    padding: 5px;
+  .modal-body {
+    max-height: 400px;
+    overflow: auto;
   }
 }
 ```
