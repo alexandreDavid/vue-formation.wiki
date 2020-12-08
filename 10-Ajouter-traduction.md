@@ -5,16 +5,21 @@ On va créer un plugin I18n qu'on va pouvoir executer sur notre application.
 Créer un fichier plugins/i18n.js qui va contenir :
 ```js
 const i18nStrings = {
-  about: 'Page à propos'
+  fr: {
+    about: 'Page à propos'
+  }
 }
 
 export default {
   install: (app) => {
-    app.provide('i18n', i18nStrings)
+    app.config.globalProperties.$lang = 'fr'
 
-    app.mixin({
-      inject: ['i18n']
-    })
+    app.config.globalProperties.$translate = (key) => {
+      return key.split('.')
+        .reduce((o, i) => { if (o) return o[i] }, i18nStrings[app.config.globalProperties.$lang])
+    }
+
+    app.provide('i18n', i18nStrings)
   }
 }
 ````
