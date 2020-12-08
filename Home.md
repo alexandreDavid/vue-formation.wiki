@@ -12,5 +12,9 @@
 * [Routage](5-Routage)
 * [Modeles](6-Modeles)
 * [Connexion API](7-Connexion-api)
+
+## Vue.js avancé
 * [Routage avancé](8-Routage-avance)
 * [Ouvrir une modal](9-Ouvrir-modal)
+* [Ajouter la traduction](10-Ajouter-traduction)
+* [Modèle 2](11-Modele-2)
