@@ -41,7 +41,7 @@ Nous allons donc utiliser SASS pour gérer notre rendu de manière efficace.
 
 Dans le terminal, lancez la commande suivante :
 ```
-npm install -D sass-loader sass
+npm install -D sass-loader@10.1.1 sass
 ```
 Il faut redémarrer le serveur s'il est toujours en marche
 ```
