@@ -59,6 +59,7 @@ On a maintenant la possibilité de saisir le style en Sass. On va donc changer l
       width: 30px;
     }
   }
+}
 </style>
 ```
 
